@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ved Yoga | Premium Home & Studio Yoga Mumbai</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Lato', sans-serif; scroll-behavior: smooth; }
+        h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+        
+        .yoga-gradient {
+            background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.6)), url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .sage-bg { background-color: #717d6c; }
+        .sage-text { color: #717d6c; }
+        .sand-bg { background-color: #f4f1ea; }
+        
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-sm border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex flex-col">
+                    <span class="text-2xl font-bold tracking-widest serif sage-text leading-none">VED YOGA</span>
+                    <span class="text-[10px] tracking-[0.3em] uppercase text-stone-500">Mind · Body · Soul</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-10 text-sm uppercase tracking-widest font-medium">
+                    <a href="#home" class="hover:text-emerald-700 transition">Home</a>
+                    <a href="#specialties" class="hover:text-emerald-700 transition">Specialties</a>
+                    <a href="#online" class="hover:text-emerald-700 transition">Online Classes</a>
+                    <a href="#contact" class="sage-bg text-white px-6 py-3 rounded-full hover:bg-emerald-900 transition shadow-lg">Book a Trial</a>
+                </div>
+                <div class="md:hidden text-2xl sage-text"><i class="fa-solid fa-leaf"></i></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="yoga-gradient min-h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8">
+                <div class="flex items-center space-x-2 text-emerald-800">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <span class="text-stone-600 font-medium ml-2">5.0 Rated Guru in Mumbai</span>
+                </div>
+                <h1 class="text-5xl md:text-7xl leading-tight">Yoga That <br><span class="italic serif">Meets You</span> <br>Where You Are.</h1>
+                <p class="text-xl text-stone-600 leading-relaxed max-w-md">
+                    Personalized yoga sessions at your doorstep, in our Khar West studio, or anywhere in the world online.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#contact" class="sage-bg text-white px-8 py-4 rounded-full text-lg font-bold hover:shadow-2xl transition-all">START YOUR JOURNEY</a>
+                    <a href="tel:09136100264" class="border border-stone-400 px-8 py-4 rounded-full text-lg font-bold hover:bg-stone-100 transition-all">CALL INSTRUCTOR</a>
+                </div>
+            </div>
+            <div class="hidden md:block relative">
+                <div class="w-96 h-96 bg-emerald-100 rounded-full absolute -top-10 -right-10 mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
+                <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80" alt="Yoga Pose" class="relative rounded-2xl shadow-2xl float-animation">
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Philosophy -->
+    <section class="py-24 sand-bg">
+        <div class="max-w-5xl mx-auto px-6 text-center space-y-6">
+            <h2 class="text-3xl md:text-5xl serif italic">"Each class leaves you feeling stronger, more balanced, and mentally refreshed."</h2>
+            <p class="text-stone-500 uppercase tracking-widest">— Happy Practitioner</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 pt-12">
+                <div class="p-4">
+                    <p class="text-4xl font-bold sage-text">11+</p>
+                    <p class="text-sm uppercase tracking-tighter">Perfect Reviews</p>
+                </div>
+                <div class="p-4">
+                    <p class="text-4xl font-bold sage-text">20+</p>
+                    <p class="text-sm uppercase tracking-tighter">Yoga Styles</p>
+                </div>
+                <div class="p-4">
+                    <p class="text-4xl font-bold sage-text">24h</p>
+                    <p class="text-sm uppercase tracking-tighter">Flexibility</p>
+                </div>
+                <div class="p-4">
+                    <p class="text-4xl font-bold sage-text">1-on-1</p>
+                    <p class="text-sm uppercase tracking-tighter">Personal Care</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Styles -->
+    <section id="specialties" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                <div class="max-w-2xl">
+                    <h2 class="text-4xl serif mb-4">Diverse Practices for Every Body</h2>
+                    <p class="text-stone-600">From the intensity of Power Yoga to the spiritual depths of Bhakti, we offer a specialized path for your specific wellness goals.</p>
+                </div>
+                <div class="text-emerald-800 font-bold border-b-2 border-emerald-800 pb-1 cursor-pointer">VIEW ALL 20 STYLES</div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Style 1 -->
+                <div class="group cursor-pointer">
+                    <div class="overflow-hidden rounded-xl mb-6 shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1599447292180-45fd84092ef0?auto=format&fit=crop&w=600&q=80" class="w-full h-80 object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <h3 class="text-2xl serif mb-2">Therapeutic & Hatha</h3>
+                    <p class="text-stone-500 leading-relaxed">Correcting posture, healing injuries, and restoring natural body alignment through ancient Hatha techniques.</p>
+                </div>
+                <!-- Style 2 -->
+                <div class="group cursor-pointer">
+                    <div class="overflow-hidden rounded-xl mb-6 shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1559594864-4ef309b4893b?auto=format&fit=crop&w=600&q=80" class="w-full h-80 object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <h3 class="text-2xl serif mb-2">Pregnancy / Prenatal</h3>
+                    <p class="text-stone-500 leading-relaxed">A gentle, supportive practice designed specifically for mothers-to-be to ensure physical and mental comfort.</p>
+                </div>
+                <!-- Style 3 -->
+                <div class="group cursor-pointer">
+                    <div class="overflow-hidden rounded-xl mb-6 shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1573590330099-d6c7355ec595?auto=format&fit=crop&w=600&q=80" class="w-full h-80 object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <h3 class="text-2xl serif mb-2">Aerial & Vinyasa Flow</h3>
+                    <p class="text-stone-500 leading-relaxed">Dynamic movements and gravity-defying poses to build core strength and ultimate flexibility.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Online Class CTA -->
+    <section id="online" class="py-20 sage-bg text-white">
+        <div class="max-w-4xl mx-auto px-6 text-center space-y-8">
+            <i class="fa-solid fa-laptop text-5xl opacity-50"></i>
+            <h2 class="text-4xl md:text-5xl serif">Yoga At Home, Worldwide</h2>
+            <p class="text-xl text-emerald-100">Can't make it to our Khar studio? Join our highly interactive online sessions. High-definition guidance as if the instructor is right there with you.</p>
+            <button class="bg-white text-emerald-900 px-10 py-4 rounded-full font-bold text-lg hover:bg-stone-100 transition shadow-xl">BOOK ONLINE SESSION</button>
+        </div>
+    </section>
+
+    <!-- Booking & Location -->
+    <section id="contact" class="py-24 bg-stone-50">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16">
+            <div class="space-y-8">
+                <h2 class="text-4xl serif">Connect With Your <br>Inner Self</h2>
+                <p class="text-stone-600">Fill out the form for a consultation. Whether you want to lose weight, find mental peace, or train to be a teacher, we have a plan for you.</p>
+                
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-800">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <p class="text-stone-700">Ganesh Society, Shivaji Nagar, Khar West, Mumbai</p>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-800">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <p class="text-stone-700">091361 00264</p>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-800">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <p class="text-stone-700">Open 24 Hours (Advance Booking Required)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-10 rounded-3xl shadow-xl border border-stone-100">
+                <form class="space-y-5">
+                    <div class="grid grid-cols-2 gap-5">
+                        <input type="text" placeholder="Name" class="w-full bg-stone-50 p-4 rounded-xl border-none focus:ring-2 focus:ring-emerald-700 outline-none">
+                        <input type="tel" placeholder="Phone" class="w-full bg-stone-50 p-4 rounded-xl border-none focus:ring-2 focus:ring-emerald-700 outline-none">
+                    </div>
+                    <select class="w-full bg-stone-50 p-4 rounded-xl border-none focus:ring-2 focus:ring-emerald-700 outline-none text-stone-500">
+                        <option>Interested in...</option>
+                        <option>Home Yoga (Khar/Juhu/Bandra)</option>
+                        <option>Studio Group Class</option>
+                        <option>Online Sessions</option>
+                        <option>Pregnancy Yoga</option>
+                        <option>Teacher Training</option>
+                    </select>
+                    <textarea rows="4" placeholder="Any health concerns or specific goals?" class="w-full bg-stone-50 p-4 rounded-xl border-none focus:ring-2 focus:ring-emerald-700 outline-none"></textarea>
+                    <button class="w-full sage-bg text-white font-bold py-5 rounded-xl hover:bg-emerald-900 transition-all uppercase tracking-widest shadow-lg">Request a Callback</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-stone-200 text-center">
+        <div class="flex justify-center space-x-8 mb-6 text-stone-400">
+            <a href="#" class="hover:text-emerald-800"><i class="fa-brands fa-instagram text-2xl"></i></a>
+            <a href="#" class="hover:text-emerald-800"><i class="fa-brands fa-facebook text-2xl"></i></a>
+            <a href="#" class="hover:text-emerald-800"><i class="fa-brands fa-whatsapp text-2xl"></i></a>
+        </div>
+        <p class="text-stone-500 text-sm italic">Namaste. 5.0 Star Rated Excellence in Yoga Therapy & Education.</p>
+        <p class="text-stone-400 text-xs mt-2">© 2023 Ved Yoga Mumbai. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Scroll Reveal Animation
+        window.addEventListener('scroll', reveal);
+        function reveal() {
+            var reveals = document.querySelectorAll('.reveal');
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var revealTop = reveals[i].getBoundingClientRect().top;
+                var revealPoint = 150;
+                if (revealTop < windowHeight - revealPoint) {
+                    reveals[i].classList.add('active');
+                }
+            }
+        }
+    </script>
+</body>
+</html>
